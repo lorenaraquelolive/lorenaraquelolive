@@ -1,6 +1,6 @@
 👩‍💻 Desenvolvedora de Software com experiência em projetos educacionais e acadêmicos
 
-🎓 Graduanda em Ciência da Computação na Universidade Federal de Sergipe (2022-2026)
+🎓 Graduada em Ciência da Computação na Universidade Federal de Sergipe (2022-2026)
 
 💡 Fascinada por tecnologia e inovação, com foco em Softwares Educacionais, Desenvolvimento Web e Programação
 
